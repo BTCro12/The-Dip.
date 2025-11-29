@@ -1,0 +1,28 @@
+{
+  "name": "The DIP",
+  "symbol": "DIP",
+  "description": "A hyper-realistic political meme featuring Trump and Elon Musk encouraging you to BUY THE DIP. Created 2025.",
+  "seller_fee_basis_points": 0,
+  "image": "https://raw.githubusercontent.com/BTCro12/The-Dip./main/file_00000000f7247246a77c34d2d68a5566.png",
+  "attributes": [
+    { "trait_type": "Category", "value": "Meme" },
+    { "trait_type": "Theme", "value": "Buy the Dip" },
+    { "trait_type": "Characters", "value": "Trump & Elon Musk" },
+    { "trait_type": "Art Style", "value": "Realistic Cartoon" }
+  ],
+  "properties": {
+    "files": [
+      {
+        "uri": "https://raw.githubusercontent.com/BTCro12/The-Dip./main/file_00000000f7247246a77c34d2d68a5566.png",
+        "type": "image/png"
+      }
+    ],
+    "category": "image",
+    "creators": [
+      {
+        "address": "YOUR_WALLET_ADDRESS",
+        "share": 100
+      }
+    ]
+  }
+}
